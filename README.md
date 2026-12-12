@@ -27,8 +27,6 @@ GCam 移植版、各类扫码/拍照 App）在切换镜头时只能看到主摄�
 ## 要求
 
 - 已 Root：KernelSU / Magisk
-- 系统内存在 `/odm/etc/camera/CameraHWConfiguration.config`
-  （ColorOS / OxygenOS / realme UI 的欧加真机型一般都有）
 - 长焦镜头本身可用（硬件正常）
 
 ## 安装
